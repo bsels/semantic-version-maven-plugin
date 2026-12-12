@@ -92,6 +92,11 @@
     <build>
         <plugins>
             <plugin>
+                <groupId>io.github.bsels</groupId>
+                <artifactId>semantic-version-maven-plugin</artifactId>
+                <version>${project.version}</version>
+            </plugin>
+            <plugin>
                 <groupId>org.jacoco</groupId>
                 <artifactId>jacoco-maven-plugin</artifactId>
                 <version>${jacoco.version}</version>
