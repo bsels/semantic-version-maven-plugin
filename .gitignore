@@ -21,6 +21,7 @@ buildNumber.properties
 .junie
 .output.txt
 out/
+.codegraph
 
 # Env
 .env
