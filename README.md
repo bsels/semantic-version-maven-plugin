@@ -61,6 +61,9 @@ Add the plugin to your `pom.xml`:
 </build>
 ```
 
+With the plugin declared in your POM, use the prefix `semantic-version`, for example
+`./mvnw semantic-version:verify` (not `semantic-version-maven-plugin:verify`).
+
 ## Goals
 
 - **create**: Creates a version Markdown file for specifying version bumps.
