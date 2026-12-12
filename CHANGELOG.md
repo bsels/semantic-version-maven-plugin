@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.8.3 - 2026-12-12
+
+### Patch
+
+Dependencies:
+
+- Bumped 'org.apache.maven:maven-core' to **3.10.3**
+- Bumped 'org.commonmark:commonmark' to **0.33.0**
+- Bumped 'com.samskivert:jmustache' to **1.17**
+- Bumped 'org.mockito:mockito-core' to **5.25.0**
+
 ## 1.8.2 - 2026-11-15
 
 ### Patch
