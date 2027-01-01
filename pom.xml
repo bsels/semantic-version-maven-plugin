@@ -34,7 +34,7 @@
     <scm>
         <connection>scm:git:git://github.com/bsels/semantic-version-maven-plugin.git</connection>
         <developerConnection>scm:git:ssh://github.com:bsels/semantic-version-maven-plugin.git</developerConnection>
-        <url>http://github.com/bsels/semantic-version-maven-plugin/tree/master</url>
+        <url>https://github.com/bsels/semantic-version-maven-plugin/tree/master</url>
     </scm>
 
     <properties>
@@ -253,7 +253,6 @@
     </dependencyManagement>
 
     <dependencies>
-        <!-- endregion -->
         <!-- region Dependencies -->
         <dependency>
             <groupId>org.apache.maven</groupId>
